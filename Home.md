@@ -1,1 +1,1 @@
-Welcome to the SmartyCMS wiki!
+# Welcome to the SmartyCMS wiki!
